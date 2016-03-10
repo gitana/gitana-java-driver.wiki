@@ -9,11 +9,15 @@ https.proxyPort
 
 This can either be done in code through any mechanism you choose or it can also be passed in to the JVM when starting your program or app server.  For example:
 
+````
    -Dhttps.proxyHost=myproxy.com -Dhttps.proxyPort=80
+````
 
 Similarly, if you're connecting to an HTTP endpoint (such as your own Docker-based installation of the Cloud CMS API), you can utilize the following System properties:
 
-   http.proxyHost
-   http.proxyPort
+````
+http.proxyHost
+http.proxyPort
+````
 
 These conventions are intended to mirror what the Java .net libraries provide by out-of-the-box.

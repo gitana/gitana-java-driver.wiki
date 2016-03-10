@@ -2,8 +2,10 @@ As of version 1.0.13 of the driver, support for HTTP and HTTPS proxies is explic
 
 Typically, the baseUrl for connections to Cloud CMS is https://api.cloudcms.com which is an HTTPS connection.  If you have a proxy server set up (such as Squid), set the following System properties to utilize the proxy:
 
-   https.proxyHost
-   https.proxyPort
+''''
+https.proxyHost
+https.proxyPort
+''''
 
 This can either be done in code through any mechanism you choose or it can also be passed in to the JVM when starting your program or app server.  For example:
 
